@@ -4,33 +4,38 @@
 
 <h1 align="center">Tiger Media Tools</h1>
 
-<p align="center">Speed Batch · Smart Frame · Camera Ingest</p>
+<p align="center">Speed Batch · Smart Frame · Photo Sprint · Camera Ingest</p>
 
 <p align="center">
   <a href="https://github.com/tigerlabco-png/tiger-media-tools/releases/download/hub/Tiger-Media-Tools.dmg">
     <img src="https://img.shields.io/badge/%E2%AC%87%20Download%20for%20Mac-F45D00?style=for-the-badge" height="56" alt="Download for Mac">
   </a>
+  &nbsp;
+  <a href="https://github.com/tigerlabco-png/tiger-media-tools/releases/download/hub-windows/Tiger-Media-Tools-Setup.exe">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20Download%20for%20Windows-F45D00?style=for-the-badge" height="56" alt="Download for Windows">
+  </a>
 </p>
 
-<p align="center"><sub>Apple silicon Mac (M1 or newer) · macOS 13 Ventura or later · always the latest version</sub></p>
+<p align="center"><sub><b>Mac:</b> Apple silicon (M1 or newer), macOS 13 Ventura or later · <b>Windows:</b> Windows 10 or 11, 64-bit (<b>beta</b>) · always the latest version</sub></p>
 
 ---
 
 ## What it is
 
 **Tiger Media Tools** brings Tiger's video tools together in one app. You download only Tiger Media Tools,
-sign in once, and install, open and update the other three from inside it:
+sign in once, and install, open and update the other apps from inside it:
 
-| App | What it does |
-|---|---|
-| **Speed Batch** | Processes video in batches: speed ramps, LUTs, exposure, music and rotation, exported in parallel. |
-| **Smart Frame** | Pulls full-quality photos out of your videos, in batches, with LUTs and color adjustments. |
-| **Camera Ingest** | Brings files straight from the camera to your Mac, over USB or Wi-Fi, into a working folder. |
+| App | What it does | Mac | Windows |
+|---|---|:-:|:-:|
+| **Speed Batch** | Processes video in batches: speed ramps, color presets, exposure, music and rotation, exported in parallel. | ✓ | ✓ (beta) |
+| **Smart Frame** | Pulls full-quality photos out of your videos, in batches, with color presets and adjustments. | ✓ | ✓ (beta) |
+| **Photo Sprint** | Edits sports photos in batches, with a preset and automatic exposure. | ✓ | ✓ (beta) |
+| **Camera Ingest** | Brings files straight from the camera to your Mac, over USB or Wi-Fi, into a working folder. | ✓ | — |
 
 Each app works on its own, and they are built to work together: Camera Ingest delivers files to a folder, and
 Speed Batch and Smart Frame can **watch that folder** and pick up each file as soon as it arrives.
 
-**One plan covers all three apps.** Everything is processed on your Mac. No video is ever uploaded.
+**One plan covers all the apps, on Mac and on Windows.** Everything is processed on your computer. No video or photo is ever uploaded.
 
 ### Speed Batch
 
@@ -76,6 +81,8 @@ For getting files off the camera without a card reader.
 
 ## How to install
 
+### Mac
+
 The apps' interface is in Portuguese. Button names are shown below as they appear in the app, with the English meaning.
 
 1. Click **Download for Mac** above.
@@ -96,6 +103,21 @@ The apps' interface is in Portuguese. Button names are shown below as they appea
    **Já Paguei, Verificar** (I've paid, check).
 6. With your plan active, click **Instalar** on Speed Batch, Smart Frame or Camera Ingest, then **Abrir** (open).
 
+### Windows (beta)
+
+The Windows apps are a **beta**: they are being tested by a small group and may still have bugs.
+
+1. Click **Download for Windows** above and open **Tiger-Media-Tools-Setup.exe**.
+2. The apps don't have a paid digital signature yet, so Windows may show *"Windows protected your PC"*
+   (*"O Windows protegeu o computador"*). That's expected. Click **More info** (**Mais informações**), then
+   **Run anyway** (**Executar assim mesmo**).
+3. Follow the installer and open **Tiger Media Tools**.
+4. Sign in or create your account as in steps 4 and 5 above. It's the same account as on the Mac.
+5. Click **Instalar** (install) on Speed Batch, Smart Frame or Photo Sprint, then **Abrir** (open).
+
+Your account works on Mac and Windows, on **one computer at a time**. If you see *"conta em uso em outro computador"*
+(account in use on another computer), close the apps on the other computer and open them again here.
+
 ## Updates
 
 When a new version is out, the app shows **Atualizar** (update) in Tiger Media Tools. You can update right away or keep
@@ -112,7 +134,7 @@ opening the version you have. There's no need to come back to this page.
 
 ## Privacy
 
-- Videos are processed **entirely on your Mac**. Nothing is uploaded.
+- Videos and photos are processed **entirely on your computer**. Nothing is uploaded.
 - Your name, email and subscription are used only for sign-in and access to the apps.
 - Payments go through a specialized payment provider. The apps never store your card details.
 
@@ -121,11 +143,14 @@ opening the version you have. There's no need to come back to this page.
 **macOS says the app is damaged. Is it a virus?**
 No. That's the standard warning for apps without Apple's paid certificate. Follow step 3 of *How to install*.
 
+**Windows says it protected my PC. Is it a virus?**
+No. That's the standard warning for apps without a paid digital signature. Follow step 2 of *Windows (beta)*.
+
 **Does it run on Intel Macs?**
 Not yet. Only on Macs with Apple silicon (M1 or newer).
 
-**Do I pay for each app separately?**
-No. One plan covers all three.
+**Do I pay for each app separately, or for Mac and Windows separately?**
+No. One plan covers all the apps, on both.
 
 **Are my original videos changed?**
 Never. The apps only read the originals and save results to the folder you choose.
